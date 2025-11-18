@@ -1,0 +1,68 @@
+<div class="page" data-name="tenant-menu-form">
+  
+  <div class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner sliding">
+      <div class="left">
+        <a href="#" class="link back">
+          <i class="icon icon-back"></i>
+          <span class="if-not-md">Back</span>
+        </a>
+      </div>
+      <div class="title" id="menu-form-title">Form Menu</div>
+    </div>
+  </div>
+
+  <div class="page-content">
+    
+    <form class="list list-inset" id="tenant-menu-form">
+      <ul>
+        <input type="hidden" name="id">
+
+        <li class="list-input">
+          <div class="item-content item-input">
+            <div class="item-inner">
+              <div class="item-title item-label">Nama Menu</div>
+              <div class="item-input-wrap">
+                <input type="text" name="name" placeholder="Contoh: Nasi Goreng Spesial" required validate>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="list-input">
+          <div class="item-content item-input">
+            <div class="item-inner">
+              <div class="item-title item-label">Harga (Rp)</div>
+              <div class="item-input-wrap">
+                <input type="number" name="price" placeholder="Contoh: 15000" required validate>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="list-input">
+          <div class="item-content item-input">
+            <div class="item-inner">
+              <div class="item-title item-label">Deskripsi</div>
+              <div class="item-input-wrap">
+                <textarea name="description" placeholder="Deskripsi singkat menu" class="resizable"></textarea>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <div class="block-title">Foto Menu</div>
+        <div class="block block-strong-inset">
+          <p>Fitur upload foto akan diimplementasikan di sini.</p>
+          <img id="menu-photo-preview" src="https://placehold.co/600x300/EEEEEE/AAAAAA?text=Preview+Foto" style="width: 100%; height: auto; margin-top: 10px;" />
+        </div>
+      </ul>
+    </form>
+
+    <div class="block block-strong-inset">
+      <a href="#" class="button button-fill button-large" id="save-menu-button">Simpan</a>
+    </div>
+
+  </div>
+</div>

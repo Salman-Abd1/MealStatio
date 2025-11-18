@@ -1,0 +1,46 @@
+<div class="page" data-name="payment-qr">
+  <div class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner sliding">
+      <div class="left">
+        <!-- 
+          Tombol "back" ini akan kembali ke halaman checkout.
+          Di aplikasi nyata, mungkin kita ingin navigasi yang berbeda.
+        -->
+        <a href="#" class="link back">
+          <i class="icon icon-back"></i>
+          <span class="if-not-md">Back</span>
+        </a>
+      </div>
+      <div class="title">Pembayaran QRIS</div>
+    </div>
+  </div>
+  <div class="page-content text-align-center">
+    
+    <div class="block-title large" style="margin-top: 24px;">Scan untuk Membayar</div>
+    
+    <div class="block-strong-inset">
+      <p>Tunjukkan QR Code ini ke kasir atau scan dengan aplikasi e-wallet kamu.</p>
+      
+      <!--  -->
+      <!-- Ini adalah placeholder untuk QR Code. -->
+      <img src="https://placehold.co/300x300/FFFFFF/000000?text=Contoh+QRIS" 
+           alt="QR Code Pembayaran" 
+           style="width: 80%; max-width: 300px; margin-top: 20px;"/>
+
+      <p class="margin-top">Total Pembayaran:<br>
+        <!-- ID ini akan diisi oleh JavaScript -->
+        <strong id="qr-total-payment" style="font-size: 24px; color: var(--f7-color-red)">Rp 0</strong>
+      </p>
+    </div>
+    
+    <div class="block">
+      <!-- 
+        Tombol ini akan mengarahkan pengguna kembali ke Home.
+        Idealnya, ini dijalankan setelah pembayaran terkonfirmasi.
+      -->
+      <a href="/home/" class="button button-fill">Selesai</a>
+    </div>
+
+  </div>
+</div>

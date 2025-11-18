@@ -1,0 +1,115 @@
+<!-- 
+  File ini hanya berisi konten untuk Tab "Home".
+  Navbar dan Toolbar (Tab Bar) akan ditangani oleh file lain.
+-->
+<div class="page" data-name="home-tab">
+  <!-- Navbar Atas -->
+  <div class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner">
+      <div class="title">MealStation</div>
+    </div>
+  </div>
+
+  <!-- Konten Halaman -->
+  <div class="page-content">
+    
+    <!-- Search Bar -->
+    <form class="searchbar">
+      <div class="searchbar-inner">
+        <div class="searchbar-input-wrap">
+          <input type="search" placeholder="Cari makanan, minuman...">
+          <i class="searchbar-icon"></i>
+          <span class="input-clear-button"></span>
+        </div>
+      </div>
+    </form>
+
+    <!-- Kategori -->
+    <div class="block-title">Kategori</div>
+    <div class="block">
+      <!-- 
+        Gunakan 'card' untuk styling, kita bisa membuatnya scrollable nanti
+      -->
+      <div class="row">
+        <div class="col-25">
+          <div class="card card-outline text-align-center" style="padding: 10px;">
+            <!-- Ganti dengan Icon -->
+            <div>🍽️</div>
+            <div style="font-size: 12px;">Makanan</div>
+          </div>
+        </div>
+        <div class="col-25">
+          <div class="card card-outline text-align-center" style="padding: 10px;">
+            <!-- Ganti dengan Icon -->
+            <div>🥤</div>
+            <div style="font-size: 12px;">Minuman</div>
+          </div>
+        </div>
+        <div class="col-25">
+          <div class="card card-outline text-align-center" style="padding: 10px;">
+            <!-- Ganti dengan Icon -->
+            <div>🍿</div>
+            <div style="font-size: 12px;">Snack</div>
+          </div>
+        </div>
+        <div class="col-25">
+          <div class="card card-outline text-align-center" style="padding: 10px;">
+            <!-- Ganti dengan Icon -->
+            <div>🏷️</div>
+            <div style="font-size: 12px;">Lainnya</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Promo -->
+    <div class="block-title">Promo Buat Kamu</div>
+    <div class="block">
+      <div class="card">
+        <div class="card-header" style="background-image: url(https://placehold.co/600x200/FF6600/FFFFFF?text=PROMO%20SPESIAL); height: 120px; background-size: cover; background-position: center; color: white; font-weight: bold;">
+          Diskon 50%
+        </div>
+        <div class="card-content card-content-padding">
+          <p>Makan hemat di akhir bulan! Dapatkan diskon 50% untuk semua menu di Warung A.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pilihan Warung (dari Page 11) -->
+    <div class="block-title">Pilihan Warung</div>
+    <div class="list media-list">
+      <ul>
+        <li>
+          <a href="#" class="item-link item-content">
+            <div class="item-media">
+              <img src="https://placehold.co/80x80/EEEEEE/AAAAAA?text=Warung" width="80" class="rounded" />
+            </div>
+            <div class="item-inner">
+              <div class="item-title-row">
+                <div class="item-title">Warung Nasi Ibu</div>
+              </div>
+              <div class="item-subtitle">Makanan, Minuman</div>
+              <div class="item-text">Jl. Merdeka No. 123</div>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="item-link item-content">
+            <div class="item-media">
+              <img src="https://placehold.co/80x80/EEEEEE/AAAAAA?text=Kopi" width="80" class="rounded" />
+            </div>
+            <div class="item-inner">
+              <div class="item-title-row">
+                <div class="item-title">Kopi Senja</div>
+              </div>
+              <div class="item-subtitle">Minuman, Snack</div>
+              <div class="item-text">Jl. Kenangan No. 45</div>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</div>

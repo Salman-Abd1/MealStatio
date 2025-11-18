@@ -1,0 +1,73 @@
+/* CSS untuk desain simple MealStation */
+
+/* Warna dasar */
+:root {
+  --primary-color: #007aff;
+  --secondary-color: #f7f7f7;
+  --text-color: #333;
+  --border-color: #ddd;
+}
+
+/* Body */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #fff;
+  color: var(--text-color);
+}
+
+/* Cards */
+.card {
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  background: #fff;
+}
+
+/* Buttons */
+.button {
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* Lists */
+.list .item-link {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.list .item-link:last-child {
+  border-bottom: none;
+}
+
+/* Badges */
+.badge {
+  border-radius: 12px;
+  font-size: 12px;
+  padding: 4px 8px;
+}
+
+/* Icons */
+.icon {
+  color: var(--primary-color);
+}
+
+/* Block titles */
+.block-title {
+  font-weight: 600;
+  color: var(--text-color);
+  margin-bottom: 8px;
+}
+
+/* Search bar */
+.searchbar {
+  background: var(--secondary-color);
+  border-radius: 8px;
+}
+
+/* Toolbar */
+.toolbar {
+  border-top: 1px solid var(--border-color);
+}
+
+/* Navbar */
+.navbar {
+  border-bottom: 1px solid var(--border-color);
+}

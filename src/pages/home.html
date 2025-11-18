@@ -1,0 +1,346 @@
+<!-- Halaman Home dengan Tabs -->
+<div class="page" data-name="home">
+  <!-- Navbar Atas -->
+  <div class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner">
+      <div class="title">MealStation</div>
+    </div>
+  </div>
+
+  <!-- Toolbar Bawah (Tab Bar) -->
+  <div class="toolbar toolbar-bottom tabbar">
+    <div class="toolbar-inner">
+      <a href="#tab-home" class="tab-link tab-link-active">
+        <i class="icon f7-icons">house_fill</i>
+        <span class="tabbar-label">Home</span>
+      </a>
+      <a href="#tab-search" class="tab-link">
+        <i class="icon f7-icons">search</i>
+        <span class="tabbar-label">Cari</span>
+      </a>
+      <a href="#tab-orders" class="tab-link">
+        <i class="icon f7-icons">bag_fill</i>
+        <span class="tabbar-label">Pesanan</span>
+      </a>
+      <a href="#tab-profile" class="tab-link">
+        <i class="icon f7-icons">person_fill</i>
+        <span class="tabbar-label">Profil</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Konten Tabs -->
+  <div class="tabs tabs-routable">
+    <!-- Tab Home -->
+    <div class="tab tab-active" id="tab-home">
+      <!-- Konten dari home-tab.html -->
+      <div class="page-content">
+        
+        <!-- Search Bar -->
+        <form class="searchbar">
+          <div class="searchbar-inner">
+            <div class="searchbar-input-wrap">
+              <input type="search" placeholder="Cari makanan, minuman...">
+              <i class="searchbar-icon"></i>
+              <span class="input-clear-button"></span>
+            </div>
+          </div>
+        </form>
+
+        <!-- Kategori -->
+        <div class="block-title">Kategori</div>
+        <div class="block">
+          <div class="row">
+            <div class="col-25">
+              <div class="card text-align-center" style="padding: 10px; border: 1px solid #ddd;">
+                <i class="icon f7-icons" style="font-size: 24px;">fork_knife</i>
+                <div style="font-size: 12px; margin-top: 5px;">Makanan</div>
+              </div>
+            </div>
+            <div class="col-25">
+              <div class="card text-align-center" style="padding: 10px; border: 1px solid #ddd;">
+                <i class="icon f7-icons" style="font-size: 24px;">cup_fill</i>
+                <div style="font-size: 12px; margin-top: 5px;">Minuman</div>
+              </div>
+            </div>
+            <div class="col-25">
+              <div class="card text-align-center" style="padding: 10px; border: 1px solid #ddd;">
+                <i class="icon f7-icons" style="font-size: 24px;">bag_fill</i>
+                <div style="font-size: 12px; margin-top: 5px;">Snack</div>
+              </div>
+            </div>
+            <div class="col-25">
+              <div class="card text-align-center" style="padding: 10px; border: 1px solid #ddd;">
+                <i class="icon f7-icons" style="font-size: 24px;">ellipsis</i>
+                <div style="font-size: 12px; margin-top: 5px;">Lainnya</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Promo -->
+        <div class="block-title">Promo Buat Kamu</div>
+        <div class="block">
+          <div class="card">
+            <div class="card-content card-content-padding">
+              <div class="row">
+                <div class="col-70">
+                  <h4>Diskon 50%</h4>
+                  <p>Makan hemat di akhir bulan! Dapatkan diskon 50% untuk semua menu di Warung A.</p>
+                </div>
+                <div class="col-30 text-align-center">
+                  <i class="icon f7-icons" style="font-size: 48px; color: #ff6600;">tag_fill</i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pilihan Warung -->
+        <div class="block-title">Pilihan Warung</div>
+        <div class="list simple-list">
+          <ul>
+            <li>
+              <a href="#" class="item-link">
+                <div class="item-content">
+                  <div class="item-inner">
+                    <div class="item-title">Warung Nasi Ibu</div>
+                    <div class="item-after">
+                      <i class="icon f7-icons">chevron_right</i>
+                    </div>
+                  </div>
+                  <div class="item-subtitle">Makanan, Minuman</div>
+                  <div class="item-text">Jl. Merdeka No. 123</div>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="item-link">
+                <div class="item-content">
+                  <div class="item-inner">
+                    <div class="item-title">Kopi Senja</div>
+                    <div class="item-after">
+                      <i class="icon f7-icons">chevron_right</i>
+                    </div>
+                  </div>
+                  <div class="item-subtitle">Minuman, Snack</div>
+                  <div class="item-text">Jl. Kenangan No. 45</div>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Tab Cari -->
+    <div class="tab" id="tab-search">
+      <div class="page-content">
+        <!-- Search Bar Lanjutan -->
+        <form class="searchbar searchbar-expandable">
+          <div class="searchbar-inner">
+            <div class="searchbar-input-wrap">
+              <input type="search" placeholder="Cari makanan, minuman, warung...">
+              <i class="searchbar-icon"></i>
+              <span class="input-clear-button"></span>
+            </div>
+            <span class="searchbar-disable-button">Cancel</span>
+          </div>
+        </form>
+
+        <!-- Filter -->
+        <div class="block-title">Filter</div>
+        <div class="block">
+          <div class="row">
+            <div class="col-50">
+              <select class="select" placeholder="Kategori">
+                <option value="semua">Semua Kategori</option>
+                <option value="makanan">Makanan</option>
+                <option value="minuman">Minuman</option>
+                <option value="snack">Snack</option>
+              </select>
+            </div>
+            <div class="col-50">
+              <select class="select" placeholder="Jarak">
+                <option value="semua">Semua Jarak</option>
+                <option value="1km">< 1 km</option>
+                <option value="5km">< 5 km</option>
+                <option value="10km">< 10 km</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hasil Pencarian -->
+        <div class="block-title">Hasil Pencarian</div>
+        <div class="list simple-list search-list">
+          <ul>
+            <li>
+              <a href="#" class="item-link">
+                <div class="item-content">
+                  <div class="item-inner">
+                    <div class="item-title">Nasi Goreng Special</div>
+                    <div class="item-after">Rp 25.000</div>
+                  </div>
+                  <div class="item-subtitle">Warung Nasi Ibu</div>
+                  <div class="item-text">Jl. Merdeka No. 123 - 2.5 km</div>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="item-link">
+                <div class="item-content">
+                  <div class="item-inner">
+                    <div class="item-title">Kopi Hitam</div>
+                    <div class="item-after">Rp 15.000</div>
+                  </div>
+                  <div class="item-subtitle">Kopi Senja</div>
+                  <div class="item-text">Jl. Kenangan No. 45 - 1.8 km</div>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab Pesanan -->
+    <div class="tab" id="tab-orders">
+      <div class="page-content">
+        <!-- Segmented Control untuk Status Pesanan -->
+        <div class="block">
+          <div class="segmented">
+            <a href="#tab-orders-active" class="button button-active">Aktif</a>
+            <a href="#tab-orders-history" class="button">Riwayat</a>
+          </div>
+        </div>
+
+        <!-- Pesanan Aktif -->
+        <div class="tabs tabs-routable">
+          <div class="tab tab-active" id="tab-orders-active">
+            <div class="block-title">Pesanan Aktif</div>
+            <div class="list simple-list">
+              <ul>
+                <li>
+                  <div class="item-content">
+                    <div class="item-inner">
+                      <div class="item-title">Warung Nasi Ibu</div>
+                      <div class="item-after">
+                        <span class="badge color-green">Sedang Diproses</span>
+                      </div>
+                    </div>
+                    <div class="item-subtitle">2 item - Rp 50.000</div>
+                    <div class="item-text">Estimasi: 15 menit</div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Riwayat Pesanan -->
+          <div class="tab" id="tab-orders-history">
+            <div class="block-title">Riwayat Pesanan</div>
+            <div class="list simple-list">
+              <ul>
+                <li>
+                  <div class="item-content">
+                    <div class="item-inner">
+                      <div class="item-title">Kopi Senja</div>
+                      <div class="item-after">
+                        <span class="badge color-gray">Selesai</span>
+                      </div>
+                    </div>
+                    <div class="item-subtitle">1 item - Rp 15.000</div>
+                    <div class="item-text">12 Nov 2025, 14:30</div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab Profil -->
+    <div class="tab" id="tab-profile">
+      <div class="page-content">
+        <!-- Profil Pengguna -->
+        <div class="block">
+          <div class="card">
+            <div class="card-content card-content-padding">
+              <div class="text-align-center">
+                <i class="icon f7-icons" style="font-size: 60px; color: #ccc;">person_circle_fill</i>
+                <h3>John Doe</h3>
+                <p>john.doe@email.com</p>
+                <p>+62 812-3456-7890</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu Profil -->
+        <div class="list">
+          <ul>
+            <li>
+              <a href="#" class="item-link item-content">
+                <div class="item-media">
+                  <i class="icon f7-icons">person_circle_fill</i>
+                </div>
+                <div class="item-inner">
+                  <div class="item-title">Edit Profil</div>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="item-link item-content">
+                <div class="item-media">
+                  <i class="icon f7-icons">location_fill</i>
+                </div>
+                <div class="item-inner">
+                  <div class="item-title">Alamat Pengiriman</div>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="item-link item-content">
+                <div class="item-media">
+                  <i class="icon f7-icons">creditcard_fill</i>
+                </div>
+                <div class="item-inner">
+                  <div class="item-title">Metode Pembayaran</div>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="item-link item-content">
+                <div class="item-media">
+                  <i class="icon f7-icons">bell_fill</i>
+                </div>
+                <div class="item-inner">
+                  <div class="item-title">Notifikasi</div>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="item-link item-content">
+                <div class="item-media">
+                  <i class="icon f7-icons">question_circle_fill</i>
+                </div>
+                <div class="item-inner">
+                  <div class="item-title">Bantuan</div>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Tombol Logout -->
+        <div class="block">
+          <a href="#" class="button button-fill button-red logout-button">Logout</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

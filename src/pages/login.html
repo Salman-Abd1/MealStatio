@@ -1,0 +1,46 @@
+<!-- 
+  data-name="login" digunakan oleh router F7 untuk identifikasi.
+  'page-content' dan 'login-screen' adalah kelas F7 untuk styling.
+-->
+<div class="page" data-name="login">
+  <div class="page-content login-screen">
+    <!-- Judul Login, sesuai Page 9 -->
+    <div class="login-screen-title">MealStation</div>
+
+    <!-- Form Login -->
+    <form>
+      <div class="list">
+        <ul>
+          <!-- Input Email -->
+          <li class="list-input">
+            <input type="email" name="email" placeholder="Email" />
+          </li>
+          <!-- Input Password -->
+          <li class="list-input">
+            <input type="password" name="password" placeholder="Password" />
+          </li>
+        </ul>
+      </div>
+
+      <!-- Tombol dan Link -->
+      <div class="list">
+        <ul>
+          <!-- Tombol Login -->
+          <li>
+            <!-- 
+              Kita tambahkan class 'login-button' agar bisa kita targetkan 
+              di JavaScript nanti untuk proses login.
+            -->
+            <a href="#" class="list-button button button-fill login-button">Login</a>
+          </li>
+        </ul>
+        <!-- Link Bantuan -->
+        <div class="block-footer">
+          <p><a href="/lupa-password/" class="link">Lupa Kata Sandi?</a></p>
+          <p><a href="/register/" class="link">Daftar Akun Baru</a></p>
+        </div>
+      </div>
+    </form>
+
+  </div>
+</div>

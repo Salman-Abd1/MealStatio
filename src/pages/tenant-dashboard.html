@@ -1,0 +1,112 @@
+<!-- 
+  FILE BARU:
+  Halaman Dashboard utama untuk Tenant (Page 17)
+-->
+<div class="page" data-name="tenant-dashboard">
+  
+  <!-- Navbar Atas -->
+  <div class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner">
+      <div class="title">Dashboard Tenant</div>
+      <!-- Tombol Logout (Tenant) -->
+      <div class="right">
+        <a href="#" class="link" id="tenant-logout-button">Logout</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 
+    Toolbar Bawah (Tab Bar Tenant)
+    Ini adalah navigasi *khusus* untuk Tenant.
+  -->
+  <div class="toolbar tabbar-labels toolbar-bottom">
+    <div class="toolbar-inner">
+      <a href="/tenant/dashboard/" class="tab-link tab-link-active">
+        <i class="icon f7-icons">pie_chart_fill</i>
+        <span class="tabbar-label">Dashboard</span>
+      </a>
+      <a href="/tenant/menu/" class="tab-link">
+        <i class="icon f7-icons">square_list_fill</i>
+        <span class="tabbar-label">Menu</span>
+      </a>
+      <a href="/tenant/orders/" class="tab-link">
+        <i class="icon f7-icons">doc_text_search</i>
+        <span class="tabbar-label">Pesanan</span>
+      </a>
+      <a href="/tenant/account/" class="tab-link">
+        <i class="icon f7-icons">person_crop_rectangle_fill</i>
+        <span class="tabbar-label">Akun</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Konten Halaman (sesuai Page 17) -->
+  <div class="page-content">
+    <div class="block-title">Ringkasan Hari Ini</div>
+    <div class="row block">
+      <div class="col-50">
+        <div class="card card-outline padding">
+          <div class="card-header" style="font-size: 14px;">Penjualan</div>
+          <div class="card-content" style="font-size: 22px; font-weight: bold;">Rp 150.000</div>
+        </div>
+      </div>
+      <div class="col-50">
+        <div class="card card-outline padding">
+          <div class="card-header" style="font-size: 14px;">Total Pesanan</div>
+          <div class="card-content" style="font-size: 22px; font-weight: bold;">5</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="block-title">Pesanan Baru (2)</div>
+    <div class="list media-list inset">
+      <ul>
+        <li>
+          <a href="/tenant/order/456/" class="item-link item-content">
+            <div class="item-inner">
+              <div class="item-title-row">
+                <div class="item-title" style="font-weight: 500;">#456 - User MealStation</div>
+                <div class="item-after">12:50</div>
+              </div>
+              <div class="item-subtitle">2 items - Rp 30.000</div>
+              <div class="item-text">
+                <span class="badge color-green">Bayar QRIS</span>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="/tenant/order/457/" class="item-link item-content">
+            <div class="item-inner">
+              <div class="item-title-row">
+                <div class="item-title" style="font-weight: 500;">#457 - Budi</div>
+                <div class="item-after">12:48</div>
+              </div>
+              <div class="item-subtitle">1 item - Rp 12.000</div>
+              <div class="item-text">
+                <span class="badge color-blue">Bayar COD</span>
+              </div>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="block-title">Menu Habis (1)</div>
+    <div class="list inset">
+      <ul>
+        <li>
+          <div class="item-content">
+            <div class="item-inner">
+              <div class="item-title">Nasi Goreng</div>
+              <div class="item-after">
+                <span class="badge color-red">Stok 0</span>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
